@@ -6,7 +6,7 @@ Go to [here](https://github.com/StirfireStudios/Jacquard/wiki/React) for more in
   - [lint](#lint)
   - [eject](#eject)
   - [dev-start](#dev-start)
-  - [Packaging](#Packaging)
+  - [Packaging](#packaging)
 
 
 ## Available Scripts
