@@ -1,6 +1,4 @@
-This project was bootstrapped with [Create React App](https://github.com/facebookincubator/create-react-app).
-
-Go to the React App Creation [page](https://github.com/StirfireStudios/Jacquard/wiki/React-App-Creation) for more info on how this app was bootstrapped.
+Go to the React App Creation [page](https://github.com/StirfireStudios/Jacquard/wiki/React-App-Creation) for more info on how this project was bootstrapped or head on over to the [Create React App](https://github.com/facebookincubator/create-react-app) github page to get the latest info.
 
 ## Table of Contents
 - [Available Scripts](#available-scripts)
