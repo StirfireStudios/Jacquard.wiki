@@ -18,7 +18,6 @@ In the project directory, you can run these commands using `npm` or `yarn` altho
 Currently this project has no tests. They will be added at a future date.
 
 Launches the test runner in the interactive watch mode.<br>
-See the section about [running tests](#running-tests) for more information.
 
 ### `lint`
 
