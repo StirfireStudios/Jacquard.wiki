@@ -34,7 +34,7 @@ Instead, it will copy all the configuration files and the transitive dependencie
 You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
 
 ### `dev-start`
-From the `frontend` directory, type `dev-start` on mac/linux and `dev-start-win` on windows. This will launch an instance of the application using Electron.
+From the `frontend` directory, type `dev-start` on mac/linux and `dev-start-win` on windows. This will launch an instance of the Electron application.
 
 If you make modifications to the source files and wish to see your changes in the Electron application without stopping and starting it, simply refresh the content within the app using `ctrl-r`/`command-r` depending on your platform of choice.
 
