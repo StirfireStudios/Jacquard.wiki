@@ -11,7 +11,7 @@ Go to [here](https://github.com/StirfireStudios/Jacquard/wiki/React) for more in
 
 ## Available Scripts
 
-In the project directory, you can run these commands using `npm` or `yarn` although `yarn` is prefe:
+In the project directory, you can run these commands using `npm` or `yarn` although `yarn` is preferred do to the performance benefits:
 
 ### `test`
 
